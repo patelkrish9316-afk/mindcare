@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - MindCare 💙</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body class="about-page">
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-heart"></i>
+                    <h2>MindCare</h2>
+                </div>
+                <button class="close-sidebar" id="closeSidebar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="user-profile">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="user-info">
+                    <h3 id="userName">Welcome</h3>
+                    <p id="userEmail">user@example.com</p>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="chat.html" class="nav-item">
+                    <i class="fas fa-comments"></i>
+                    <span>Chat</span>
+                </a>
+                <a href="dashboard.html" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="resources.html" class="nav-item">
+                    <i class="fas fa-book"></i>
+                    <span>Resources</span>
+                </a>
+                <a href="about.html" class="nav-item active">
+                    <i class="fas fa-info-circle"></i>
+                    <span>About</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="btn-secondary" onclick="toggleDarkMode()">
+                    <i class="fas fa-moon"></i> Dark Mode
+                </button>
+                <button class="btn-secondary" onclick="logout()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main About Area -->
+        <main class="main-content">
+            <header class="top-bar">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="top-bar-title">
+                    <h2>ℹ️ About MindCare</h2>
+                </div>
+            </header>
+
+            <div class="about-content">
+                <!-- Project Header -->
+                <div class="about-header">
+                    <div class="about-logo">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h1>MindCare - Mental Health AI Buddy</h1>
+                    <p class="project-id">Project ID: PID069</p>
+                    <p class="tagline">Your safe space for emotional support and mental wellness</p>
+                </div>
+
+                <!-- Project Overview -->
+                <section class="about-section">
+                    <h2><i class="fas fa-info-circle"></i> Project Overview</h2>
+                    <div class="about-card">
+                        <p><strong>MindCare</strong> is an AI-powered mental health companion designed as a student project to provide emotional support, mood tracking, and guidance for individuals seeking mental wellness resources.</p>
+                        <p>This application helps users identify their emotional states, offers supportive responses, and encourages seeking professional help when needed.</p>
+                    </div>
+                </section>
+
+                <!-- Purpose -->
+                <section class="about-section">
+                    <h2><i class="fas fa-bullseye"></i> Purpose</h2>
+                    <div class="purpose-grid">
+                        <div class="purpose-card">
+                            <i class="fas fa-search"></i>
+                            <h3>Self-Identification</h3>
+                            <p>Help users recognize and understand their mental health state through guided questions</p>
+                        </div>
+                        <div class="purpose-card">
+                            <i class="fas fa-hands-helping"></i>
+                            <h3>Emotional Support</h3>
+                            <p>Provide caring, non-judgmental support and validation for users' feelings</p>
+                        </div>
+                        <div class="purpose-card">
+                            <i class="fas fa-compass"></i>
+                            <h3>Guidance</h3>
+                            <p>Encourage healthy coping strategies and professional help-seeking when appropriate</p>
+                        </div>
+                        <div class="purpose-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>Safe Space</h3>
+                            <p>Create a judgment-free environment for users to express their feelings</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Features -->
+                <section class="about-section">
+                    <h2><i class="fas fa-star"></i> Core Features</h2>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">😊</div>
+                            <div class="feature-content">
+                                <h3>Mood Check-ins</h3>
+                                <p>Daily mood tracking with options: Happy, Stressed, Anxious, Sad, Tired</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">❓</div>
+                            <div class="feature-content">
+                                <h3>Self-Identification Questions</h3>
+                                <p>Guided questions about stress, sleep, motivation, focus, and emotions</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💬</div>
+                            <div class="feature-content">
+                                <h3>Supportive Responses</h3>
+                                <p>Empathetic AI responses with emotional validation and self-care tips</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📊</div>
+                            <div class="feature-content">
+                                <h3>Mood Analytics</h3>
+                                <p>Visual dashboard showing mood trends, patterns, and check-in streaks</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🆘</div>
+                            <div class="feature-content">
+                                <h3>Crisis Detection</h3>
+                                <p>Automatic detection of crisis keywords with immediate helpline information</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📚</div>
+                            <div class="feature-content">
+                                <h3>Resource Library</h3>
+                                <p>Curated mental health resources, helplines, and self-care techniques</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Methodology -->
+                <section class="about-section">
+                    <h2><i class="fas fa-cogs"></i> Methodology</h2>
+                    <div class="about-card">
+                        <h3>Technical Approach</h3>
+                        <ul class="methodology-list">
+                            <li><strong>Pattern Matching:</strong> Keyword-based conversation flow system</li>
+                            <li><strong>Mood Tracking:</strong> localStorage-based data persistence for mood history</li>
+                            <li><strong>Crisis Detection:</strong> Real-time keyword monitoring for emergency situations</li>
+                            <li><strong>Response System:</strong> Context-aware responses based on user mood and inputs</li>
+                            <li><strong>Data Visualization:</strong> Chart.js for mood analytics and trends</li>
+                        </ul>
+
+                        <h3 style="margin-top: 2rem;">Conversation Design</h3>
+                        <ul class="methodology-list">
+                            <li>Friendly, warm tone mirroring a caring friend</li>
+                            <li>Simple, accessible language suitable for students</li>
+                            <li>Non-judgmental and validating responses</li>
+                            <li>Progressive question flow based on user responses</li>
+                            <li>Balance between support and encouraging professional help</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Important Disclaimers -->
+                <section class="about-section">
+                    <h2><i class="fas fa-exclamation-triangle"></i> Important Disclaimers</h2>
+                    <div class="disclaimer-card warning">
+                        <h3>What MindCare IS:</h3>
+                        <ul>
+                            <li>✅ A supportive companion for emotional well-being</li>
+                            <li>✅ A tool for self-reflection and mood tracking</li>
+                            <li>✅ A resource guide for mental health information</li>
+                            <li>✅ An encouragement system for seeking professional help</li>
+                        </ul>
+
+                        <h3 style="margin-top: 1.5rem;">What MindCare IS NOT:</h3>
+                        <ul>
+                            <li>❌ A replacement for professional mental health care</li>
+                            <li>❌ A diagnostic tool for mental health conditions</li>
+                            <li>❌ A source of medical advice or treatment</li>
+                            <li>❌ A prescription service for medications</li>
+                            <li>❌ An emergency response service</li>
+                        </ul>
+
+                        <div class="disclaimer-highlight">
+                            <p><strong>Always consult qualified mental health professionals for diagnosis, treatment, and emergency situations.</strong></p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Privacy & Data -->
+                <section class="about-section">
+                    <h2><i class="fas fa-lock"></i> Privacy & Data Security</h2>
+                    <div class="about-card">
+                        <ul class="privacy-list">
+                            <li><i class="fas fa-check-circle"></i> All conversations are stored locally in your browser</li>
+                            <li><i class="fas fa-check-circle"></i> No data is sent to external servers</li>
+                            <li><i class="fas fa-check-circle"></i> You maintain full control over your data</li>
+                            <li><i class="fas fa-check-circle"></i> Clear browser data to remove all conversation history</li>
+                            <li><i class="fas fa-check-circle"></i> Export feature allows you to save your chat history</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Target Audience -->
+                <section class="about-section">
+                    <h2><i class="fas fa-users"></i> Target Audience</h2>
+                    <div class="about-card">
+                        <p>MindCare is designed primarily for:</p>
+                        <ul class="audience-list">
+                            <li><strong>Students</strong> experiencing academic stress, anxiety, or emotional challenges</li>
+                            <li><strong>Young adults</strong> seeking emotional support and self-reflection tools</li>
+                            <li><strong>Anyone</strong> looking for a safe space to express feelings and learn about mental health</li>
+                            <li><strong>Individuals</strong> who may be hesitant to seek professional help initially</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Limitations -->
+                <section class="about-section">
+                    <h2><i class="fas fa-info"></i> Project Limitations</h2>
+                    <div class="about-card">
+                        <p>As a student project, MindCare has the following limitations:</p>
+                        <ul class="limitations-list">
+                            <li>Uses pattern-matching rather than advanced AI/ML models</li>
+                            <li>Limited conversation depth and context understanding</li>
+                            <li>Cannot provide personalized treatment plans</li>
+                            <li>Data stored locally only (not synchronized across devices)</li>
+                            <li>Designed for educational purposes and general support</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Future Enhancements -->
+                <section class="about-section">
+                    <h2><i class="fas fa-rocket"></i> Future Enhancements</h2>
+                    <div class="about-card">
+                        <p>Potential improvements for future versions:</p>
+                        <ul class="future-list">
+                            <li>Integration with NLP models for better conversation understanding</li>
+                            <li>Multi-language support</li>
+                            <li>Connection with licensed therapists for consultations</li>
+                            <li>Mobile app development</li>
+                            <li>Community support features</li>
+                            <li>Guided meditation and relaxation exercises</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Credits -->
+                <section class="about-section">
+                    <h2><i class="fas fa-heart"></i> Acknowledgments</h2>
+                    <div class="about-card">
+                        <p>This project was developed as an academic initiative to raise awareness about mental health and provide accessible emotional support tools for students.</p>
+                        <p style="margin-top: 1rem;"><strong>Mental Health Helplines Referenced:</strong></p>
+                        <ul>
+                            <li>India Mental Health Helpline: 14416</li>
+                            <li>AASRA: 9820466726</li>
+                            <li>Vandrevala Foundation: 1860-2662-345</li>
+                            <li>iCall: 9152987821</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Contact -->
+                <section class="about-section">
+                    <h2><i class="fas fa-envelope"></i> Contact & Support</h2>
+                    <div class="about-card">
+                        <p>For questions, feedback, or support regarding this project:</p>
+                        <p style="margin-top: 1rem;">
+                            <strong>Project ID:</strong> PID069<br>
+                            <strong>Project Name:</strong> MindCare - Mental Health AI Buddy<br>
+                            <strong>Purpose:</strong> Student Academic Project
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+MindCare - Mental Health AI Buddy (PID069)
+Academic Project License
+
+Copyright (c) 2024 MindCare Project
+
+==============================================================================
+ACADEMIC USE LICENSE
+==============================================================================
+
+This project is released under an Academic Use License for educational and
+non-commercial purposes.
+
+PERMISSIONS:
+✓ Use for educational purposes
+✓ Study the code and learn from it
+✓ Modify for personal learning projects
+✓ Share with attribution in academic contexts
+✓ Use as reference material in courses
+✓ Include in academic portfolios with credit
+
+RESTRICTIONS:
+✗ Commercial use without explicit permission
+✗ Remove or modify copyright notices
+✗ Claim original authorship
+✗ Use for harmful purposes
+✗ Provide medical services or diagnosis
+✗ Represent as a professional medical tool
+
+REQUIREMENTS:
+→ Provide clear attribution to MindCare (PID069)
+→ Maintain disclaimer notices
+→ Include this license in derivatives
+→ Acknowledge student project nature
+→ Do not misrepresent capabilities
+
+==============================================================================
+DISCLAIMER
+==============================================================================
+
+THIS SOFTWARE IS PROVIDED "AS IS" FOR EDUCATIONAL PURPOSES ONLY.
+
+MindCare is a STUDENT ACADEMIC PROJECT designed to:
+- Demonstrate web development skills
+- Raise mental health awareness
+- Provide emotional support resources
+- Showcase conversational AI concepts
+
+MindCare IS NOT:
+- A medical device or diagnostic tool
+- A replacement for professional mental health care
+- A licensed therapeutic service
+- Clinically validated or FDA approved
+- Suitable for emergency mental health situations
+
+MENTAL HEALTH DISCLAIMER:
+This application provides general emotional support and information only.
+It does not provide medical advice, diagnosis, or treatment. Always seek
+the advice of qualified mental health professionals with any questions
+regarding mental health conditions. Never disregard professional medical
+advice or delay seeking it because of information from this application.
+
+IN CRISIS:
+If you or someone you know is in crisis, immediately contact:
+- India Mental Health Helpline: 14416
+- AASRA: 9820466726
+- Vandrevala Foundation: 1860-2662-345
+- Local emergency services
+
+==============================================================================
+LIABILITY LIMITATION
+==============================================================================
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHORS AND CONTRIBUTORS OF
+THIS PROJECT SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING IN ANY WAY OUT OF
+THE USE OF THIS SOFTWARE.
+
+This includes but is not limited to:
+- Loss of data or information
+- Personal injury or emotional distress
+- Business interruption
+- Medical consequences
+- Any other pecuniary loss
+
+USER RESPONSIBILITY:
+Users assume all responsibility and risk for the use of this software.
+Users must exercise their own judgment regarding the appropriateness of
+using this application for their needs.
+
+==============================================================================
+ATTRIBUTION REQUIREMENTS
+==============================================================================
+
+When using or referencing this project in academic contexts, please include:
+
+MindCare - Mental Health AI Buddy
+Project ID: PID069
+Student Academic Project
+[Year]
+https://[repository-url]
+
+For academic citations:
+[Author Name]. (2024). MindCare - Mental Health AI Buddy: A Web-Based
+Mental Health Support Application. Student Project PID069. [Institution].
+
+==============================================================================
+THIRD-PARTY COMPONENTS
+==============================================================================
+
+This project uses the following third-party libraries via CDN:
+
+1. Chart.js - MIT License
+   https://www.chartjs.org/
+
+2. Font Awesome - Font Awesome Free License
+   https://fontawesome.com/
+
+3. Google Fonts (Poppins) - Open Font License
+   https://fonts.google.com/
+
+Please refer to their respective licenses for terms of use.
+
+==============================================================================
+DATA PRIVACY
+==============================================================================
+
+PRIVACY NOTICE:
+- All user data is stored locally in browser localStorage
+- No data is transmitted to external servers
+- No cookies or tracking technologies are used
+- No analytics or user monitoring
+- Users maintain full control of their data
+- Clear browser data to permanently remove information
+
+SECURITY NOTE:
+This is a student project using client-side storage. For production use,
+implement proper security measures including:
+- Backend authentication with secure password hashing
+- HTTPS encryption
+- Secure session management
+- Database with proper access controls
+- Data encryption at rest and in transit
+
+==============================================================================
+MODIFICATION & DISTRIBUTION
+==============================================================================
+
+PERMITTED MODIFICATIONS:
+✓ Customize for personal learning
+✓ Adapt for different educational contexts
+✓ Translate to other languages
+✓ Enhance features for academic projects
+✓ Improve accessibility features
+
+DISTRIBUTION REQUIREMENTS:
+→ Include this license file
+→ Maintain copyright notices
+→ Document significant changes
+→ Preserve disclaimer messages
+→ Credit original project (PID069)
+
+==============================================================================
+CONTRIBUTION
+==============================================================================
+
+For educational purposes, contributions to improve this project are welcome:
+- Bug fixes
+- Feature enhancements
+- Documentation improvements
+- Accessibility improvements
+- Internationalization/localization
+
+All contributions should maintain the educational and supportive nature of
+the project and must not introduce features that claim medical diagnostic
+or treatment capabilities.
+
+==============================================================================
+ENDORSEMENT
+==============================================================================
+
+This project has not been endorsed by, and is not affiliated with:
+- Any medical institutions or organizations
+- Mental health professional associations
+- Government health departments
+- Commercial mental health services
+- Educational institutions (unless explicitly stated)
+
+All external resources and helplines listed are provided for informational
+purposes only and do not constitute endorsement.
+
+==============================================================================
+TERMINATION
+==============================================================================
+
+Your rights under this license will terminate automatically if you fail to
+comply with any of its terms and conditions. Upon termination, you must:
+- Cease all use of the software
+- Delete all copies in your possession
+- Remove any public distributions
+
+==============================================================================
+GOVERNING LAW
+==============================================================================
+
+This license and any disputes arising from it shall be governed by the laws
+of the jurisdiction in which the project was created, without regard to
+conflict of law principles.
+
+==============================================================================
+CONTACT
+==============================================================================
+
+Project: MindCare - Mental Health AI Buddy
+ID: PID069
+Type: Student Academic Project
+Purpose: Educational & Mental Health Awareness
+
+For questions regarding this license or the project, please contact through
+official academic project submission channels.
+
+==============================================================================
+ACKNOWLEDGMENTS
+==============================================================================
+
+This project acknowledges and thanks:
+- Mental health awareness movements worldwide
+- Organizations providing crisis helplines
+- Open source software communities
+- Students and educators in mental health fields
+- All individuals working to reduce mental health stigma
+
+==============================================================================
+VERSION INFORMATION
+==============================================================================
+
+License Version: 1.0
+Last Updated: 2024
+Project Version: 1.0 (Complete)
+
+==============================================================================
+
+By using this software, you acknowledge that you have read this license,
+understand it, and agree to be bound by its terms and conditions.
+
+If you do not agree to these terms, you are not permitted to use,
+modify, or distribute this software.
+
+==============================================================================
+END OF LICENSE
+==============================================================================
+
+MindCare Project (PID069)
+"Your Mental Health Matters" 💙

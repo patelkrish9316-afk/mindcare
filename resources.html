@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - MindCare 💙</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body class="resources-page">
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-heart"></i>
+                    <h2>MindCare</h2>
+                </div>
+                <button class="close-sidebar" id="closeSidebar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="user-profile">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="user-info">
+                    <h3 id="userName">Welcome</h3>
+                    <p id="userEmail">user@example.com</p>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="chat.html" class="nav-item">
+                    <i class="fas fa-comments"></i>
+                    <span>Chat</span>
+                </a>
+                <a href="dashboard.html" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="resources.html" class="nav-item active">
+                    <i class="fas fa-book"></i>
+                    <span>Resources</span>
+                </a>
+                <a href="about.html" class="nav-item">
+                    <i class="fas fa-info-circle"></i>
+                    <span>About</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="btn-secondary" onclick="toggleDarkMode()">
+                    <i class="fas fa-moon"></i> Dark Mode
+                </button>
+                <button class="btn-secondary" onclick="logout()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Resources Area -->
+        <main class="main-content">
+            <header class="top-bar">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="top-bar-title">
+                    <h2>📚 Mental Health Resources</h2>
+                </div>
+            </header>
+
+            <div class="resources-content">
+                <!-- Emergency Section -->
+                <div class="emergency-section">
+                    <div class="emergency-header">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <h2>In Crisis? Get Immediate Help</h2>
+                    </div>
+                    <p>If you or someone you know is in immediate danger, please reach out to these crisis helplines:</p>
+                    
+                    <div class="helplines-grid">
+                        <div class="helpline-card urgent">
+                            <div class="helpline-icon">
+                                <i class="fas fa-phone-volume"></i>
+                            </div>
+                            <h3>India Mental Health Helpline</h3>
+                            <a href="tel:14416" class="helpline-number">14416</a>
+                            <p>24/7 Mental Health Support</p>
+                        </div>
+
+                        <div class="helpline-card">
+                            <div class="helpline-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3>AASRA</h3>
+                            <a href="tel:9820466726" class="helpline-number">9820466726</a>
+                            <p>24/7 Crisis Helpline</p>
+                        </div>
+
+                        <div class="helpline-card">
+                            <div class="helpline-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3>Vandrevala Foundation</h3>
+                            <a href="tel:18602662345" class="helpline-number">1860-2662-345</a>
+                            <p>Mental Health Support</p>
+                        </div>
+
+                        <div class="helpline-card">
+                            <div class="helpline-icon">
+                                <i class="fas fa-user-friends"></i>
+                            </div>
+                            <h3>iCall Helpline</h3>
+                            <a href="tel:9152987821" class="helpline-number">9152987821</a>
+                            <p>Mon-Sat, 8 AM - 10 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Self-Care Tips -->
+                <div class="resource-section">
+                    <h2><i class="fas fa-spa"></i> Self-Care Tips</h2>
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <div class="tip-icon">🧘‍♀️</div>
+                            <h3>Breathing Exercises</h3>
+                            <p><strong>4-7-8 Technique:</strong> Breathe in for 4 seconds, hold for 7 seconds, breathe out for 8 seconds. Repeat 4 times.</p>
+                        </div>
+
+                        <div class="tip-card">
+                            <div class="tip-icon">🌳</div>
+                            <h3>Connect with Nature</h3>
+                            <p>Spend 10-15 minutes outside daily. Fresh air and nature can significantly improve your mood and reduce stress.</p>
+                        </div>
+
+                        <div class="tip-card">
+                            <div class="tip-icon">📝</div>
+                            <h3>Journaling</h3>
+                            <p>Write down your thoughts and feelings. List 3 things you're grateful for each day to cultivate positivity.</p>
+                        </div>
+
+                        <div class="tip-card">
+                            <div class="tip-icon">💤</div>
+                            <h3>Sleep Hygiene</h3>
+                            <p>Maintain a regular sleep schedule. Avoid screens 1 hour before bed. Create a calming bedtime routine.</p>
+                        </div>
+
+                        <div class="tip-card">
+                            <div class="tip-icon">🎨</div>
+                            <h3>Creative Expression</h3>
+                            <p>Engage in creative activities like drawing, painting, writing, or music. Express yourself without judgment.</p>
+                        </div>
+
+                        <div class="tip-card">
+                            <div class="tip-icon">👥</div>
+                            <h3>Social Connection</h3>
+                            <p>Reach out to friends or family. Even a short conversation can lift your spirits and provide support.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grounding Techniques -->
+                <div class="resource-section">
+                    <h2><i class="fas fa-anchor"></i> Grounding Techniques</h2>
+                    <div class="technique-card">
+                        <h3>5-4-3-2-1 Technique</h3>
+                        <p>Use this when feeling anxious or overwhelmed:</p>
+                        <ul class="technique-list">
+                            <li><strong>5 things</strong> you can see around you</li>
+                            <li><strong>4 things</strong> you can touch or feel</li>
+                            <li><strong>3 things</strong> you can hear</li>
+                            <li><strong>2 things</strong> you can smell</li>
+                            <li><strong>1 thing</strong> you can taste</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- When to Seek Professional Help -->
+                <div class="resource-section">
+                    <h2><i class="fas fa-user-md"></i> When to Seek Professional Help</h2>
+                    <div class="professional-help-card">
+                        <p>Consider talking to a mental health professional if you experience:</p>
+                        <ul class="help-list">
+                            <li>Persistent sadness or hopelessness lasting more than 2 weeks</li>
+                            <li>Difficulty functioning in daily life (work, school, relationships)</li>
+                            <li>Changes in sleep patterns or appetite</li>
+                            <li>Loss of interest in activities you once enjoyed</li>
+                            <li>Thoughts of self-harm or suicide</li>
+                            <li>Excessive worry or anxiety that interferes with daily activities</li>
+                            <li>Sudden mood swings or personality changes</li>
+                        </ul>
+                        <div class="help-cta">
+                            <p><strong>Remember:</strong> Seeking help is a sign of strength, not weakness. Mental health professionals are trained to help you navigate difficult emotions and situations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Useful Websites -->
+                <div class="resource-section">
+                    <h2><i class="fas fa-globe"></i> Helpful Websites</h2>
+                    <div class="links-grid">
+                        <a href="https://www.nimhans.ac.in/" target="_blank" class="resource-link">
+                            <i class="fas fa-hospital"></i>
+                            <div>
+                                <h4>NIMHANS</h4>
+                                <p>National Institute of Mental Health</p>
+                            </div>
+                        </a>
+                        <a href="https://www.who.int/health-topics/mental-health" target="_blank" class="resource-link">
+                            <i class="fas fa-heartbeat"></i>
+                            <div>
+                                <h4>WHO Mental Health</h4>
+                                <p>World Health Organization Resources</p>
+                            </div>
+                        </a>
+                        <a href="https://yourmindmatters.in/" target="_blank" class="resource-link">
+                            <i class="fas fa-brain"></i>
+                            <div>
+                                <h4>Your Mind Matters</h4>
+                                <p>Mental Health Information Portal</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
